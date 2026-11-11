@@ -1,0 +1,22 @@
+{
+  "dataset": "BANKING77",
+  "owner": "PolyAI",
+  "license": "CC-BY-4.0",
+  "revision": "57ec275d8078af65b7731c2a98be812d844a6d6b",
+  "files": [
+    {
+      "file": "train.csv",
+      "url": "https://raw.githubusercontent.com/PolyAI-LDN/task-specific-datasets/57ec275d8078af65b7731c2a98be812d844a6d6b/banking_data/train.csv",
+      "sha256": "b06e26ac675513959a63135f11b94ea7786ed02da65db93a5650d8838cbc664b",
+      "bytes": 839073
+    },
+    {
+      "file": "test.csv",
+      "url": "https://raw.githubusercontent.com/PolyAI-LDN/task-specific-datasets/57ec275d8078af65b7731c2a98be812d844a6d6b/banking_data/test.csv",
+      "sha256": "d12d6e3bc4c3103966ae786dc435913c0c563dfa328f5a3646d0e62cfeeb474d",
+      "bytes": 239961
+    }
+  ],
+  "citation": "Casanueva et al. (2020), Efficient Intent Detection with Dual Sentence Encoders",
+  "paper": "https://arxiv.org/abs/2003.04807"
+}

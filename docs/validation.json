@@ -1,0 +1,33 @@
+{
+  "validation_date": "2026-11-11",
+  "python": "3.12.7",
+  "checks": [
+    {
+      "command": "python -m ruff check signaldesk tests",
+      "exit_code": 0,
+      "output": "All checks passed!\n"
+    },
+    {
+      "command": "python -m pytest -q",
+      "exit_code": 0,
+      "output": "..........                                                               [100%]\n10 passed in 1.15s\n"
+    },
+    {
+      "command": "python -m signaldesk evaluate",
+      "exit_code": 0,
+      "output": "{\n  \"rows\": 3080,\n  \"accuracy_all\": 0.8788961038961038,\n  \"routed\": 2798,\n  \"reviewed\": 282,\n  \"coverage\": 0.9084415584415585,\n  \"routed_precision\": 0.9203002144388849,\n  \"routed_precision_lower_95\": 0.9096792966614945,\n  \"wrong_routes\": 223,\n  \"modeled_cost_per_100\": 67.07792207792208,\n  \"assumed_wrong_route_cost\": 8.0,\n  \"assumed_review_cost\": 1.0,\n  \"confidence_mean\": 0.6137183960571331,\n  \"macro_f1_all\": 0.8790883050221053,\n  \"baseline_accuracy\": 0.3146103896103896,\n  \"baseline_macro_f1\": 0.31768097561801306,\n  \"threshold_validation_only\": 0.2,\n  \"split\": {\n    \"official_training\": 10003,\n    \"training_duplicates_removed\": 4,\n    \"training_test_overlap_removed\": 7,\n    \"fit\": 7993,\n    \"validation\": 1999,\n    \"test\": 3080\n  },\n  \"intents\": 77,\n  \"training_seconds_local\": 2.8617327500032843,\n  \"test_batch_seconds_local\": 0.02537033400585642,\n  \"source_revision\": \"57ec275d8078af65b7731c2a98be812d844a6d6b\",\n  \"decision\": \"HUMAN_REVIEW_PILOT_ONLY\",\n  \"handwritten_challenge_count\": 7,\n  \"handwritten_challenge_routed\": 2\n}\n"
+    }
+  ],
+  "artifact_sha256": {
+    "reports/challenge_examples.json": "65fd928af4e115af2f1d5b18ab8f09538c4cdb11b3f0ed6b46384020544ae502",
+    "reports/error_examples.json": "469d89e3ac6aaf07029c8125121893c475631e23dbe68ee555698ca89d8ee0ba",
+    "reports/evaluation.md": "b4ebcbdd24147072e3af928374626e2b37746536de641fba1853c0ae7e65f77e",
+    "reports/metrics.json": "0ca5b06a8a1b7c55d18753fb42080d671e481cb8b8d40f0b55db1ad58489c847",
+    "reports/per_intent.csv": "0ace07e71ee2ac75f4f8ebbc29507ba56ec21dd5d4e71f96dcb56f222847398b",
+    "reports/test_predictions.csv": "d0de62da0bb5a44490083815f5d35cd2baaf405fc535198ce071d7e890a29eed",
+    "reports/tradeoff.html": "d8344be89a8a49f5430c0f2943cb393efec4a5e57cf03256b45d2d940e8994eb",
+    "reports/tradeoff.png": "1a652a8434191d2faf339c939434eb542a16be33b4f763b3a42231649a8c5a39",
+    "reports/validation_policy_curve.csv": "d37b8882e18998502e939c6a1b003659b1e6634eeaac789703366cbeaa117671"
+  },
+  "scope": "Local execution. Hosted CI is recorded separately; future user studies are not completed."
+}

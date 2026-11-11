@@ -1,0 +1,33 @@
+{
+  "rows": 3080,
+  "accuracy_all": 0.8788961038961038,
+  "routed": 2798,
+  "reviewed": 282,
+  "coverage": 0.9084415584415585,
+  "routed_precision": 0.9203002144388849,
+  "routed_precision_lower_95": 0.9096792966614945,
+  "wrong_routes": 223,
+  "modeled_cost_per_100": 67.07792207792208,
+  "assumed_wrong_route_cost": 8.0,
+  "assumed_review_cost": 1.0,
+  "confidence_mean": 0.6137183960571331,
+  "macro_f1_all": 0.8790883050221053,
+  "baseline_accuracy": 0.3146103896103896,
+  "baseline_macro_f1": 0.31768097561801306,
+  "threshold_validation_only": 0.2,
+  "split": {
+    "official_training": 10003,
+    "training_duplicates_removed": 4,
+    "training_test_overlap_removed": 7,
+    "fit": 7993,
+    "validation": 1999,
+    "test": 3080
+  },
+  "intents": 77,
+  "training_seconds_local": 2.8617327500032843,
+  "test_batch_seconds_local": 0.02537033400585642,
+  "source_revision": "57ec275d8078af65b7731c2a98be812d844a6d6b",
+  "decision": "HUMAN_REVIEW_PILOT_ONLY",
+  "handwritten_challenge_count": 7,
+  "handwritten_challenge_routed": 2
+}

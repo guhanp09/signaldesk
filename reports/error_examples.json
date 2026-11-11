@@ -1,0 +1,430 @@
+[
+  {
+    "text": "How do I locate my card?",
+    "truth": "card_arrival",
+    "prediction": "activate_my_card",
+    "accepted": false,
+    "confidence": 0.08503527373796153,
+    "features": [
+      {
+        "term": "card",
+        "logit_contribution": 0.8630841918542268
+      },
+      {
+        "term": "my card",
+        "logit_contribution": 0.8193886181281886
+      },
+      {
+        "term": "how",
+        "logit_contribution": 0.3339166100666986
+      },
+      {
+        "term": "how do",
+        "logit_contribution": 0.30498881349559315
+      },
+      {
+        "term": "my",
+        "logit_contribution": 0.19170903773720446
+      },
+      {
+        "term": "do",
+        "logit_contribution": 0.15476465950347443
+      }
+    ]
+  },
+  {
+    "text": "I ordered a card but it has not arrived. Help please!",
+    "truth": "card_arrival",
+    "prediction": "transfer_not_received_by_recipient",
+    "accepted": true,
+    "confidence": 0.23673805026803918,
+    "features": [
+      {
+        "term": "arrived",
+        "logit_contribution": 0.8159939476388405
+      },
+      {
+        "term": "not arrived",
+        "logit_contribution": 0.6341189549518711
+      },
+      {
+        "term": "has not",
+        "logit_contribution": 0.5863205622211474
+      },
+      {
+        "term": "has",
+        "logit_contribution": 0.4185929067598475
+      },
+      {
+        "term": "it",
+        "logit_contribution": 0.35290082895498315
+      },
+      {
+        "term": "not",
+        "logit_contribution": 0.2757392482146149
+      },
+      {
+        "term": "it has",
+        "logit_contribution": 0.2605621686849403
+      }
+    ]
+  },
+  {
+    "text": "My card has not arrived yet.",
+    "truth": "card_arrival",
+    "prediction": "transfer_not_received_by_recipient",
+    "accepted": true,
+    "confidence": 0.25480899669123125,
+    "features": [
+      {
+        "term": "arrived",
+        "logit_contribution": 0.98843271022566
+      },
+      {
+        "term": "not arrived",
+        "logit_contribution": 0.7681232429017428
+      },
+      {
+        "term": "has not",
+        "logit_contribution": 0.7102239226825559
+      },
+      {
+        "term": "yet",
+        "logit_contribution": 0.5255787267221403
+      },
+      {
+        "term": "has",
+        "logit_contribution": 0.5070514585397385
+      },
+      {
+        "term": "arrived yet",
+        "logit_contribution": 0.35343812363144617
+      },
+      {
+        "term": "not",
+        "logit_contribution": 0.3340094533997554
+      }
+    ]
+  },
+  {
+    "text": "When will I get my card?",
+    "truth": "card_arrival",
+    "prediction": "card_delivery_estimate",
+    "accepted": true,
+    "confidence": 0.5885357833823688,
+    "features": [
+      {
+        "term": "my card",
+        "logit_contribution": 1.081216976556532
+      },
+      {
+        "term": "when will",
+        "logit_contribution": 0.9523333656437316
+      },
+      {
+        "term": "when",
+        "logit_contribution": 0.8474524416785675
+      },
+      {
+        "term": "will",
+        "logit_contribution": 0.5798758233929779
+      },
+      {
+        "term": "card",
+        "logit_contribution": 0.5641831445042098
+      },
+      {
+        "term": "get my",
+        "logit_contribution": 0.5441504475768751
+      },
+      {
+        "term": "will get",
+        "logit_contribution": 0.41271213439813387
+      }
+    ]
+  },
+  {
+    "text": "How long does a card delivery take?",
+    "truth": "card_arrival",
+    "prediction": "card_delivery_estimate",
+    "accepted": true,
+    "confidence": 0.5972770048277896,
+    "features": [
+      {
+        "term": "delivery",
+        "logit_contribution": 2.0534812557891153
+      },
+      {
+        "term": "how long",
+        "logit_contribution": 0.8664709411143275
+      },
+      {
+        "term": "long",
+        "logit_contribution": 0.7580428702328412
+      },
+      {
+        "term": "long does",
+        "logit_contribution": 0.48904947814895033
+      },
+      {
+        "term": "card",
+        "logit_contribution": 0.4781615117398143
+      },
+      {
+        "term": "does",
+        "logit_contribution": 0.3039380889291977
+      },
+      {
+        "term": "how",
+        "logit_contribution": 0.24231432728871705
+      }
+    ]
+  },
+  {
+    "text": "I'm starting to think my card is lost because it still hasn't arrived, can you help?",
+    "truth": "card_arrival",
+    "prediction": "lost_or_stolen_card",
+    "accepted": true,
+    "confidence": 0.33214577324118244,
+    "features": [
+      {
+        "term": "lost",
+        "logit_contribution": 1.117969922612504
+      },
+      {
+        "term": "my card",
+        "logit_contribution": 0.5831783363049935
+      },
+      {
+        "term": "card is",
+        "logit_contribution": 0.49284184349890103
+      },
+      {
+        "term": "card",
+        "logit_contribution": 0.41366219373519475
+      },
+      {
+        "term": "is lost",
+        "logit_contribution": 0.3889057961180999
+      },
+      {
+        "term": "think my",
+        "logit_contribution": 0.337660831432284
+      },
+      {
+        "term": "help",
+        "logit_contribution": 0.3102561966845975
+      }
+    ]
+  },
+  {
+    "text": "Can I link another card to my account?",
+    "truth": "card_linking",
+    "prediction": "getting_spare_card",
+    "accepted": true,
+    "confidence": 0.4164556456694457,
+    "features": [
+      {
+        "term": "another card",
+        "logit_contribution": 2.203520558101922
+      },
+      {
+        "term": "another",
+        "logit_contribution": 1.4380464923251308
+      },
+      {
+        "term": "card",
+        "logit_contribution": 0.6394922315835854
+      },
+      {
+        "term": "account",
+        "logit_contribution": 0.12939613743796322
+      },
+      {
+        "term": "to my",
+        "logit_contribution": 0.12208907909489002
+      },
+      {
+        "term": "can",
+        "logit_contribution": 0.10270243034392114
+      },
+      {
+        "term": "card to",
+        "logit_contribution": 0.07195003354879159
+      }
+    ]
+  },
+  {
+    "text": "Is it a good time to exchange?",
+    "truth": "exchange_rate",
+    "prediction": "exchange_charge",
+    "accepted": false,
+    "confidence": 0.1648212889245117,
+    "features": [
+      {
+        "term": "exchange",
+        "logit_contribution": 1.738978947594705
+      },
+      {
+        "term": "to exchange",
+        "logit_contribution": 1.1355625596067158
+      },
+      {
+        "term": "is",
+        "logit_contribution": 0.1373886195744928
+      },
+      {
+        "term": "is it",
+        "logit_contribution": 0.06809581761854416
+      },
+      {
+        "term": "to",
+        "logit_contribution": 0.03627287103939285
+      }
+    ]
+  },
+  {
+    "text": "when does the rate get determined",
+    "truth": "exchange_rate",
+    "prediction": "card_payment_wrong_exchange_rate",
+    "accepted": false,
+    "confidence": 0.15503856649354505,
+    "features": [
+      {
+        "term": "rate",
+        "logit_contribution": 1.9012400044661082
+      },
+      {
+        "term": "the rate",
+        "logit_contribution": 0.4166729205722343
+      },
+      {
+        "term": "does the",
+        "logit_contribution": 0.25877367307505045
+      },
+      {
+        "term": "the",
+        "logit_contribution": 0.24299996468812712
+      },
+      {
+        "term": "when",
+        "logit_contribution": 0.11696382285066749
+      },
+      {
+        "term": "does",
+        "logit_contribution": 0.0243776421277671
+      }
+    ]
+  },
+  {
+    "text": "Why am I being charged more ?",
+    "truth": "card_payment_wrong_exchange_rate",
+    "prediction": "transaction_charged_twice",
+    "accepted": true,
+    "confidence": 0.20726709868680226,
+    "features": [
+      {
+        "term": "charged",
+        "logit_contribution": 1.1210371015779919
+      },
+      {
+        "term": "am being",
+        "logit_contribution": 0.5173385712921986
+      },
+      {
+        "term": "charged more",
+        "logit_contribution": 0.3932346474937249
+      },
+      {
+        "term": "being charged",
+        "logit_contribution": 0.33386009270461225
+      },
+      {
+        "term": "being",
+        "logit_contribution": 0.2773585348463641
+      },
+      {
+        "term": "why am",
+        "logit_contribution": 0.27188781978603416
+      },
+      {
+        "term": "more",
+        "logit_contribution": 0.2453115222290444
+      }
+    ]
+  },
+  {
+    "text": "The exchange rate seems off on this transaction",
+    "truth": "card_payment_wrong_exchange_rate",
+    "prediction": "wrong_exchange_rate_for_cash_withdrawal",
+    "accepted": true,
+    "confidence": 0.378444188128486,
+    "features": [
+      {
+        "term": "rate",
+        "logit_contribution": 1.2514455169324874
+      },
+      {
+        "term": "exchange rate",
+        "logit_contribution": 1.0524184721339436
+      },
+      {
+        "term": "the exchange",
+        "logit_contribution": 0.9033345742537934
+      },
+      {
+        "term": "exchange",
+        "logit_contribution": 0.8899269323265511
+      },
+      {
+        "term": "seems",
+        "logit_contribution": 0.20751811301538822
+      },
+      {
+        "term": "the",
+        "logit_contribution": 0.20575120972627867
+      },
+      {
+        "term": "this transaction",
+        "logit_contribution": 0.19773647714276646
+      }
+    ]
+  },
+  {
+    "text": "the conversion value for my card payments is incorrect.",
+    "truth": "card_payment_wrong_exchange_rate",
+    "prediction": "reverted_card_payment?",
+    "accepted": false,
+    "confidence": 0.08150314343463679,
+    "features": [
+      {
+        "term": "card payments",
+        "logit_contribution": 0.7546647293210752
+      },
+      {
+        "term": "payments",
+        "logit_contribution": 0.6834662824055449
+      },
+      {
+        "term": "my card",
+        "logit_contribution": 0.32732764962755184
+      },
+      {
+        "term": "card",
+        "logit_contribution": 0.16710387545185446
+      },
+      {
+        "term": "my",
+        "logit_contribution": 0.16144818885335963
+      },
+      {
+        "term": "for my",
+        "logit_contribution": 0.09878578677837957
+      },
+      {
+        "term": "the",
+        "logit_contribution": 0.07485684029899697
+      }
+    ]
+  }
+]
