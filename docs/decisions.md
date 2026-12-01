@@ -1,4 +1,4 @@
-# Model and decision records — November 2026
+# Model and decision records
 
 1. **Keep a cheap baseline.** Intent-name overlap establishes a reproducible low-cost reference. It is weaker than a
    trained lexical baseline or modern encoder; no state-of-the-art claim is made.

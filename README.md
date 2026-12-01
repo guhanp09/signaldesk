@@ -64,5 +64,3 @@ Casanueva et al. (2020), *Efficient Intent Detection with Dual Sentence Encoders
 [Paper](https://arxiv.org/abs/2003.04807). Source revision and downloaded-file hashes are in
 [data/provenance.json](data/provenance.json). Raw CSVs and locally trained models are excluded from Git.
 Public excerpts retain this attribution. Project source uses the MIT license.
-
-Initial implementation: November 2026.
