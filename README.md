@@ -2,6 +2,8 @@
 
 **Route support requests only when the measured trade-off justifies it.**
 
+Original project work ran from May to October 2024. I created this GitHub repository for the portfolio edition on 11 November 2026. The classifier, routing threshold and benchmark below describe that edition.
+
 SignalDesk is an evaluated NLP intent router with an explicit review boundary. It compares a simple keyword baseline
 with a learned TF-IDF/logistic model, selects an operating threshold on validation data, and reports errors on the
 untouched official BANKING77 test set. It returns suggestions; it never sends responses or changes accounts.
