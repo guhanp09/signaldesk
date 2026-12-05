@@ -1,14 +1,21 @@
 # SignalDesk
 
-**Route support requests only when the measured trade-off justifies it.**
+Suggest a route for a banking support request and decide when a person should review it. The prototype covers 77 intents.
+
+**[Compare routing policies](https://guhanp09.github.io/project-portfolio/signaldesk/)** · [Routing evaluation](reports/evaluation.md) · [Run from source](#run)
+
+[![SignalDesk walkthrough displaying accepted precision, coverage and review workload](https://guhanp09.github.io/project-portfolio/assets/previews/signaldesk.png)](https://guhanp09.github.io/project-portfolio/signaldesk/)
+
+## Start with this decision
+
+Switch from routing every query to using the review cutoff. On 3,080 held-out queries, the cutoff removed 150 wrong suggestions and sent 282 cases to review. The 223 wrong accepted routes informed the recommendation for a shadow pilot.
+
+<details>
+<summary>Project chronology</summary>
 
 Original project work ran from May to October 2024. I created this GitHub repository for the portfolio edition on 11 November 2026. The classifier, routing threshold and benchmark below describe that edition.
 
-SignalDesk is an evaluated NLP intent router with an explicit review boundary. It compares a simple keyword baseline
-with a learned TF-IDF/logistic model, selects an operating threshold on validation data, and reports errors on the
-untouched official BANKING77 test set. It returns suggestions; it never sends responses or changes accounts.
-
-![Coverage and precision](reports/tradeoff.png)
+</details>
 
 ## Measured benchmark results
 
