@@ -2,13 +2,13 @@
 
 Suggest a route for a banking support request and decide when a person should review it. The prototype covers 77 intents.
 
-**[Compare routing policies](https://guhanp09.github.io/project-portfolio/signaldesk/)** · [Routing evaluation](reports/evaluation.md) · [Run from source](#run)
+**[Start the guided tutorial](https://guhanp09.github.io/project-portfolio/signaldesk/#tutorial)** · [Routing evaluation](reports/evaluation.md) · [Run from source](#run)
 
-[![SignalDesk walkthrough displaying accepted precision, coverage and review workload](https://guhanp09.github.io/project-portfolio/assets/previews/signaldesk.png)](https://guhanp09.github.io/project-portfolio/signaldesk/)
+[![SignalDesk tutorial highlights the 373 wrong routes under Route all](https://guhanp09.github.io/project-portfolio/assets/previews/signaldesk.png?v=guide)](https://guhanp09.github.io/project-portfolio/signaldesk/#tutorial)
 
-## Start with this decision
+## What you’ll try
 
-Switch from routing every query to using the review cutoff. On 3,080 held-out queries, the cutoff removed 150 wrong suggestions and sent 282 cases to review. The 223 wrong accepted routes informed the recommendation for a shadow pilot.
+Start with Route all and find the wrong routes. Then try the cutoff and compare the review queue it creates with the work a team would take on if it reviewed every query.
 
 <details>
 <summary>Project chronology</summary>
